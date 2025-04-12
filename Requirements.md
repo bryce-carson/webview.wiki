@@ -6,4 +6,4 @@ You'll need SWIG to generate the R bindings for webview. Follow [webview's instr
 
 ## Documentation
 * https://www.swig.org/Doc4.3/R.html
-* The webview README
+* The [webview README](https://github.com/webview/webview/blob/master/README.md)
